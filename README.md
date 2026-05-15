@@ -23,9 +23,8 @@ I originally built HSSH as a simple personal script to make my daily SSH connect
 
 You can install HSSH using our automated deployment script. Just run the following one-liner in your terminal:
 ```bash
-bash <(curl -Ls https://raw.githubusercontent.com/YOUR_USERNAME/hssh/main/deploy.sh)
-> **Important:** Make sure to replace `YOUR_USERNAME` in the URL above with your actual GitHub username before running the command or sharing it.
-
+bash <(curl -Ls https://raw.githubusercontent.com/hamid-hra/hssh/main/deploy.sh)
+```
 ## 📖 Usage
 
 HSSH provides a simple command-line interface. You can interact with your servers using either their **Alias** or their **Static ID**.
